@@ -12,7 +12,7 @@ import com.lzurch3r.scrunchesapp.ui.theme.ScrunchesAppTheme
 import com.lzurch3r.scrunchesapp.viewmodel.MusicViewModel
 
 
-class MainActivity : ComponentActivity() {
+class MainActivity : ComponentActivity() {  
     private val viewModel: MusicViewModel by viewModels()
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
